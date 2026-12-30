@@ -1,0 +1,4 @@
+requests
+Minio
+python-dotenv
+pyspark
